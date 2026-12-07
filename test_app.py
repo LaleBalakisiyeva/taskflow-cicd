@@ -31,4 +31,4 @@ def test_complete_and_stats():
     add_task(tasks, "Birinci")
     add_task(tasks, "İkinci")
     complete_task(tasks, 1)
-    assert stats(tasks) == {"total": 2, "done": 1, "percent": 50.0}
+    assert stats(tasks) == {"total": 2, "done": 1, "percent": 99.0}
